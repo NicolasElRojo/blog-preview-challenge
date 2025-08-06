@@ -58,4 +58,4 @@ I noticed I really dont know enough yet to bigger projects, but well, first baby
 ## Author
 
 - Website - [Nicolas Rojo](https://github.com/NicolasElRojo)
-- Frontend Mentor - [@NicolasElRojo](https://www.frontendmentor.io/profile/NicolasElRojo)
+- Frontend Mentor - [@NicolasElRojo](https://www.frontendmentor.io/profile/NicolasElRojo)"# blog-preview-challenge" 
